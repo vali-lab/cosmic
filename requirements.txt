@@ -7,4 +7,7 @@ fastapi
 uvicorn
 pydantic
 openai
+pyzmq==27.1.0
+cryptography==46.0.3
+protobuf==6.33.1
 
