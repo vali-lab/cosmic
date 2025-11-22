@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: mon_projet
+Version: 0.1
+Requires-Dist: pyzmq==27.1.0
+Requires-Dist: cryptography==46.0.3
+Requires-Dist: protobuf==6.33.1
+Dynamic: requires-dist
