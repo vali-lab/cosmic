@@ -1,0 +1,10 @@
+aiohttp
+pyyaml
+requests
+rich
+python-dotenv
+fastapi
+uvicorn
+pydantic
+openai
+
